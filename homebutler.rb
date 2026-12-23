@@ -1,28 +1,28 @@
 class Homebutler < Formula
   desc "Tells you what changed on your server, and only what is worth telling"
   homepage "https://github.com/Higangssh/homebutler"
-  version "1.17.0"
+  version "1.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Higangssh/homebutler/releases/download/v1.17.0/homebutler_1.17.0_darwin_arm64.tar.gz"
-      sha256 "27cd3e1c040fdffc6bc001c07dc0e20795e89a031b1a85ff6461212d1a880822"
+      url "https://github.com/Higangssh/homebutler/releases/download/v1.18.0/homebutler_1.18.0_darwin_arm64.tar.gz"
+      sha256 "6e408985583ecccb4430bcfbf803e14689850f5fc20a0d58503ff03e511f891b"
     end
     on_intel do
-      url "https://github.com/Higangssh/homebutler/releases/download/v1.17.0/homebutler_1.17.0_darwin_amd64.tar.gz"
-      sha256 "df4aa1aec80f6aabd10129a364a6ce20b50fdd637ef48fb26010331126b3c351"
+      url "https://github.com/Higangssh/homebutler/releases/download/v1.18.0/homebutler_1.18.0_darwin_amd64.tar.gz"
+      sha256 "fc2e21eb0aaf7d109e71382f6b8f54b4c6b648420748fba00b8a9d37bbebaf01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Higangssh/homebutler/releases/download/v1.17.0/homebutler_1.17.0_linux_arm64.tar.gz"
-      sha256 "fe3696a1a3273cc903b6d51f518e705e717e970abd08242443be926e4d0dab19"
+      url "https://github.com/Higangssh/homebutler/releases/download/v1.18.0/homebutler_1.18.0_linux_arm64.tar.gz"
+      sha256 "cb4868bef7077bdfba9194397876f6b2dfdbb5901b8b6da2ed601476bbae5954"
     end
     on_intel do
-      url "https://github.com/Higangssh/homebutler/releases/download/v1.17.0/homebutler_1.17.0_linux_amd64.tar.gz"
-      sha256 "e1f9218e9fdee52a0c5b41eda550f19b25ebb2f30bfae8495f88b914e62eab62"
+      url "https://github.com/Higangssh/homebutler/releases/download/v1.18.0/homebutler_1.18.0_linux_amd64.tar.gz"
+      sha256 "57342f14b0c8c786fcfbaf3a124467527ef931eda7066159e884565d8ea68f85"
     end
   end
 
